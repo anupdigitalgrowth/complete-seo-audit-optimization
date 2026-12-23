@@ -1,47 +1,31 @@
-# Robots.txt Audit
+# Robots.txt and crawl controls
 
-## Purpose
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-This audit analyzes the website's `robots.txt` file to ensure crawl directives correctly manage search engine bot traffic, allow access to critical asset files (CSS/JS), and prevent indexing of sensitive or redundant paths.
+## Fundamentals
 
-## Scope
+Robots.txt controls crawler access; it is not authentication or reliable removal from search.
 
-[ADD PAGES / URLS CHECKED: e.g., `https://domain.com/robots.txt`, subdirectories, user agents, allow/disallow directives]
+## Audit procedure
 
-## Audit Method
+Check /robots.txt for syntax, user-agent groups and accidentally blocked CSS, JS or important paths. Compare against approved public inventory.
 
-[ADD ACTUAL METHOD / TOOLS: e.g., Google Search Console Robots.txt Tester, TechnicalSEO.com Robots.txt Fetcher, Direct browser inspection]
+## Optimization playbook
 
-## Checklist
+Allow public content and assets; restrict nonessential crawling where appropriate. Use authenticated access for private content; allow crawling of a URL if a crawler must see its noindex.
 
-- [ ] Confirm `robots.txt` file is located in root directory (`https://domain.com/robots.txt`)
-- [ ] Verify HTTP response status of `robots.txt` (Must be 200 OK)
-- [ ] Ensure critical site sections (homepage, services, landing pages, blog) are NOT blocked
-- [ ] Confirm CSS, JavaScript, and image files are NOT blocked from search bots
-- [ ] Verify syntax correctness (`User-agent:`, `Disallow:`, `Allow:`, `Sitemap:`)
-- [ ] Check for proper blocking of admin, login, staging, or internal search result URLs
-- [ ] Confirm absolute URL link to primary XML sitemap is included
+## Practical example (illustrative, not observed)
 
-## Findings
+Example: User-agent: * followed by Disallow: /internal-search/ and Sitemap: https://example.com/sitemap.xml on separate lines.
 
-[ADD ACTUAL FINDINGS: Detail syntax errors, unintended crawl blocks, or missing sitemap directives.]
+## Acceptance criteria
 
-## Evidence
+Test representative allowed and blocked paths and inspect rendered page.
 
-[ADD SCREENSHOT / DATA / REFERENCE: Insert full raw text of existing robots.txt or GSC Robots Tester output screenshot.]
+## Evidence and status
 
-## Priority
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
 
-[High / Medium / Low / Informational]
+## Official reference
 
-## Recommendation
-
-[ADD ACTUAL RECOMMENDATION: Provide exact updated robots.txt directive blocks for deployment.]
-
-## Implementation Status
-
-[Not Started / In Progress / Completed / Not Applicable]
-
-## Notes
-
-[ADD ADDITIONAL NOTES: Note any bot-specific rules (e.g., Googlebot vs. Bingbot vs. AI crawlers).]
+https://developers.google.com/search/docs/crawling-indexing/robots/intro

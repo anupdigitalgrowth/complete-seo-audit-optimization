@@ -1,47 +1,31 @@
-# XML Sitemap Audit
+# XML sitemaps
 
-## Purpose
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-This audit evaluates the XML sitemap structure, formatting, freshness, and submission to ensure search engines have a clean, up-to-date roadmap of all primary canonical URLs.
+## Fundamentals
 
-## Scope
+A sitemap is a discovery hint, not a promise of indexation.
 
-[ADD PAGES / URLS CHECKED: e.g., `/sitemap.xml`, `/sitemap_index.xml`, page sitemaps, post sitemaps, image sitemaps]
+## Audit procedure
 
-## Audit Method
+Fetch sitemap from the verified origin, validate XML and list URLs. Compare with canonical, indexable 200 pages; exclude redirects, noindex and errors. Check Search Console submission status.
 
-[ADD ACTUAL METHOD / TOOLS: e.g., XML Sitemap Validator, Screaming Frog Sitemap Crawl mode, Google Search Console Sitemaps Report]
+## Optimization playbook
 
-## Checklist
+Generate absolute canonical URLs and accurate lastmod when pages meaningfully change. Split large inventories into sitemap indexes if necessary.
 
-- [ ] Verify XML sitemap existence and location (e.g., `https://domain.com/sitemap.xml`)
-- [ ] Ensure XML sitemap is referenced in `robots.txt`
-- [ ] Verify XML sitemap format compliance with Sitemaps.org protocol standards
-- [ ] Confirm XML sitemap contains ONLY 200 OK canonical URLs (No 301, 404, 5xx, or noindexed URLs)
-- [ ] Check XML sitemap size limits (Max 50,000 URLs or 50MB per uncompressed sitemap file)
-- [ ] Confirm submission and status in Google Search Console Sitemaps report
-- [ ] Check last modification dates (`<lastmod>`) accuracy and dynamic updates
+## Practical example (illustrative, not observed)
 
-## Findings
+List https://example.com/seo/ and https://example.com/contact/ only if intended for search, not /admin/ or redirected variants.
 
-[ADD ACTUAL FINDINGS: Detail sitemap validation errors, non-200 URLs found in sitemaps, or submission warnings.]
+## Acceptance criteria
 
-## Evidence
+Sitemap parses, intended URLs return 200, canonical agrees and GSC reads it successfully.
 
-[ADD SCREENSHOT / DATA / REFERENCE: Attach GSC Sitemaps Report screenshot or sitemap XML snippet.]
+## Evidence and status
 
-## Priority
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
 
-[High / Medium / Low / Informational]
+## Official reference
 
-## Recommendation
-
-[ADD ACTUAL RECOMMENDATION: Specify sitemap regeneration rules, removal of non-canonical URLs, or GSC re-submission.]
-
-## Implementation Status
-
-[Not Started / In Progress / Completed / Not Applicable]
-
-## Notes
-
-[ADD ADDITIONAL NOTES: Note any CMS plugin settings (e.g., Yoast, Rank Math) controlling sitemap generation.]
+https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap

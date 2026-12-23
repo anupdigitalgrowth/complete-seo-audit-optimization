@@ -1,47 +1,31 @@
-# Heading Structure Audit (H1-H6)
+# Heading hierarchy and semantic content
 
-## Purpose
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-This audit analyzes heading hierarchy (`<h1>`, `<h2>`, `<h3>`, `<h4>`) across key URLs to ensure proper structural flow, single H1 enforcement per page, primary and secondary keyword integration, and accessibility compliance.
+## Fundamentals
 
----
+Headings organize meaning and aid navigation; one clear primary heading is a useful convention, not a ranking rule.
 
-## Heading Audit Overview Matrix
+## Audit procedure
 
-| Page URL | Current H1 | H2 Headings Count | H3 Headings Count | Hierarchy Valid? | Primary Issues | Optimization Status |
-|---|---|---|---|---|---|---|
-| `[ADD URL 1]` | `[ADD CURRENT H1]` | `[ADD COUNT]` | `[ADD COUNT]` | `[Yes / No]` | `[ADD ISSUES]` | `[Pending]` |
-| `[ADD URL 2]` | `[ADD CURRENT H1]` | `[ADD COUNT]` | `[ADD COUNT]` | `[Yes / No]` | `[ADD ISSUES]` | `[Pending]` |
+Review H1–H6 in rendered DOM, check logical heading order and compare visible topic to the title. Test screen-reader heading navigation.
 
----
+## Optimization playbook
 
-## Page-by-Page Heading Breakdown
+Use a descriptive H1 and H2 sections that answer user questions; avoid headings purely for font sizing.
 
-### Page 01: `[ADD URL 1]`
+## Practical example (illustrative, not observed)
 
-- **Target URL:** `[ADD URL]`
-- **Current H1 Tag:** `[ADD CURRENT H1]`
-- **Current H2 Tags:**
-  - `[ADD H2 - 1]`
-  - `[ADD H2 - 2]`
-- **Current H3 Tags:**
-  - `[ADD H3 - 1]`
-- **Heading Hierarchy Evaluation:** `[ADD EVALUATION: e.g., Multiple H1s detected, skipped levels from H1 to H3]`
-- **Issues Identified:** `[ADD ACTUAL ISSUES: e.g., Missing primary keyword in H1, H2s used purely for CSS styling]`
-- **Recommendations:** `[ADD RECOMMENDED HEADING STRUCTURE]`
-- **Implementation Status:** `[Not Started / In Progress / Completed]`
-- **Evidence / Notes:** `[ADD SCREENSHOT OR NOTES]`
+H1 SEO Services; H2 Technical Audit; H2 On-Page Optimization; H3 Metadata Review under the matching section.
 
----
+## Acceptance criteria
 
-### Page 02: `[ADD URL 2]`
+Heading outline is meaningful and important content is visible.
 
-- **Target URL:** `[ADD URL]`
-- **Current H1 Tag:** `[ADD CURRENT H1]`
-- **Current H2 Tags:** `[ADD CURRENT H2s]`
-- **Current H3 Tags:** `[ADD CURRENT H3s]`
-- **Heading Hierarchy Evaluation:** `[ADD EVALUATION]`
-- **Issues Identified:** `[ADD ACTUAL ISSUES]`
-- **Recommendations:** `[ADD RECOMMENDED HEADING STRUCTURE]`
-- **Implementation Status:** `[Not Started / In Progress / Completed]`
-- **Evidence / Notes:** `[ADD SCREENSHOT OR NOTES]`
+## Evidence and status
+
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
+
+## Official reference
+
+https://developers.google.com/search/docs/fundamentals/seo-starter-guide

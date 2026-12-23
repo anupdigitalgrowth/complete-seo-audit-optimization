@@ -1,33 +1,31 @@
-# URL Structure Audit
+# SEO-friendly URLs and redirects
 
-## Purpose
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-This audit evaluates the website's URL architecture to ensure URLs are clean, keyword-relevant, human-readable, lowercase, properly hyphenated, and logically organized within subdirectories.
+## Fundamentals
 
----
+Descriptive stable URLs help users understand site structure.
 
-## URL Structure Audit Matrix
+## Audit procedure
 
-| Page Name | Current URL | Recommended Clean URL | SEO Considerations | Recommendation | Status |
-|---|---|---|---|---|---|
-| `[ADD PAGE 1]` | `[ADD CURRENT URL]` | `[ADD RECOMMENDED URL]` | `[e.g., Dynamic IDs, uppercase letters, underscores]` | `[ADD RECOMMENDATION]` | `[Pending]` |
-| `[ADD PAGE 2]` | `[ADD CURRENT URL]` | `[ADD RECOMMENDED URL]` | `[e.g., Overly long URL, missing target keyword]` | `[ADD RECOMMENDATION]` | `[Pending]` |
+Inventory paths, parameters, duplicate variants and redirects. Assess internal links and existing traffic before changing any URL.
 
----
+## Optimization playbook
 
-## Detailed URL Analysis
+Prefer meaningful hyphenated paths; change existing URLs only when justified and map relevant permanent redirects. Preserve query parameters where needed.
 
-### Page 01: `[ADD PAGE 1]`
+## Practical example (illustrative, not observed)
 
-- **Target Page:** `[ADD PAGE NAME]`
-- **Current URL:** `[ADD CURRENT URL]`
-- **SEO Considerations:**
-  - **Readability:** `[High / Medium / Low]`
-  - **Keyword Inclusion:** `[Yes / No]`
-  - **URL Length:** `[ADD CHAR COUNT]`
-  - **Separator Use:** `[Hyphens (-) / Underscores (_) / Spaces]`
-  - **Case Standard:** `[Lowercase / Mixed Case]`
-- **Identified Issues:** `[ADD ACTUAL ISSUES: e.g., Uses dates or session parameters, non-descriptive numeric string]`
-- **Recommendation:** `[ADD RECOMMENDED URL + 301 REDIRECT REQUIREMENT IF URL CHANGES]`
-- **Implementation Status:** `[Not Started / In Progress / Completed]`
-- **Notes:** `[ADD NOTES]`
+Proposed /services/local-seo/ rather than /service?id=8 for a new page; do not rename a successful existing URL just for keywords.
+
+## Acceptance criteria
+
+Old URL maps to equivalent new 200 URL with no chains; update internal links and sitemap.
+
+## Evidence and status
+
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
+
+## Official reference
+
+https://developers.google.com/search/docs/crawling-indexing/url-structure

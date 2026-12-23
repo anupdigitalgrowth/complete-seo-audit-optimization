@@ -1,47 +1,31 @@
-# Canonicalization Audit
+# Canonicalization and duplicate URLs
 
-## Purpose
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-This audit inspects canonical tag (`<link rel="canonical" href="..." />`) implementation to ensure search engines recognize the master version of each page, preventing duplicate content issues caused by parameters, trailing slashes, or HTTP/HTTPS variants.
+## Fundamentals
 
-## Scope
+A canonical link suggests a preferred representative URL; it is a signal, not an absolute instruction.
 
-[ADD PAGES / URLS CHECKED: e.g., All indexed URLs, parameterized URLs, pagination, and trailing slash variants]
+## Audit procedure
 
-## Audit Method
+Group equivalent pages by content, parameters, protocol and host. Compare HTML and HTTP canonical signals, sitemap inclusion, links and GSC-selected canonical.
 
-[ADD ACTUAL METHOD / TOOLS: e.g., Screaming Frog Canonical Tag Extraction, Chrome DevTools DOM inspection, Google Search Console URL Inspection]
+## Optimization playbook
 
-## Checklist
+Choose one indexable 200 URL per equivalent group. Use consistent links and sitemap entries; redirect obsolete equivalents when appropriate.
 
-- [ ] Verify every indexable page has a valid, self-referential canonical tag
-- [ ] Ensure canonical URLs are absolute (e.g., `https://domain.com/page/`) not relative (`/page/`)
-- [ ] Confirm canonical tags match domain protocol (HTTPS) and preferred domain format (WWW vs Non-WWW)
-- [ ] Check parameterized/session URLs canonicalize back to clean primary master URLs
-- [ ] Verify paginated series canonicalize properly (Self-referential canonicals on page 2, 3, etc.)
-- [ ] Ensure canonicalized pages are NOT blocked in `robots.txt` or marked `noindex`
-- [ ] Check for conflicting canonical tags in HTML `<head>` vs. HTTP headers
+## Practical example (illustrative, not observed)
 
-## Findings
+/seo/?utm_source=email may canonicalize to /seo/ when page content is identical. Do not canonicalize distinct service pages together.
 
-[ADD ACTUAL FINDINGS: Detail missing canonical tags, relative canonicals, or self-canonicalization mismatches.]
+## Acceptance criteria
 
-## Evidence
+Declared canonical resolves and agrees with sitemap and links; monitor GSC-selected canonical.
 
-[ADD SCREENSHOT / DATA / REFERENCE: Provide code snippets of `<head>` canonical tags or Screaming Frog canonical export data.]
+## Evidence and status
 
-## Priority
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
 
-[High / Medium / Low / Informational]
+## Official reference
 
-## Recommendation
-
-[ADD ACTUAL RECOMMENDATION: Detail how to configure dynamic canonical tags in CMS or head templates.]
-
-## Implementation Status
-
-[Not Started / In Progress / Completed / Not Applicable]
-
-## Notes
-
-[ADD ADDITIONAL NOTES: Note any cross-domain canonical implementations if applicable.]
+https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls

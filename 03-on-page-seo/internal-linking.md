@@ -1,30 +1,31 @@
-# Internal Linking Audit
+# Internal linking and site architecture
 
-## Purpose
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-This audit evaluates the internal linking structure across key landing pages and blog content to improve PageRank flow, anchor text relevance, contextual linking depth, topic cluster connectivity, and navigation hierarchy.
+## Fundamentals
 
----
+Internal links help people and crawlers discover related pages.
 
-## Internal Linking Audit Matrix
+## Audit procedure
 
-| Source Page URL | Target Page URL | Current Anchor Text | Recommended Anchor Text | Link Purpose | Status |
-|---|---|---|---|---|---|
-| `[ADD SOURCE URL]` | `[ADD TARGET URL]` | `[ADD ANCHOR TEXT]` | `[ADD RECOMMENDED ANCHOR]` | `[Contextual / Navigation / Topic Cluster]` | `[Pending]` |
-| `[ADD SOURCE URL]` | `[ADD TARGET URL]` | `[ADD ANCHOR TEXT]` | `[ADD RECOMMENDED ANCHOR]` | `[Siloing / Conversion / Cross-link]` | `[Pending]` |
+Compare navigation, sitemap and crawl exports; identify orphan candidates. Review anchor text, click depth and links from relevant pages.
 
----
+## Optimization playbook
 
-## Detailed Linking Opportunities
+Link related service pages from relevant articles with descriptive anchors; use real HTML anchors with href and avoid excessive forced links.
 
-### Linking Strategy Item 01
+## Practical example (illustrative, not observed)
 
-- **Source Page:** `[ADD SOURCE URL]`
-- **Target Page:** `[ADD TARGET URL]`
-- **Anchor Text:** `[ADD ANCHOR TEXT]`
-- **Link Purpose:** `[e.g., Pass PageRank authority from high-performing blog post to commercial service page]`
-- **Rel Attribute:** `[dofollow / nofollow / sponsored / ugc]`
-- **Identified Issues:** `[ADD ACTUAL ISSUES: e.g., Generic "click here" anchor text, orphan target page, broken internal link]`
-- **Recommendation:** `[ADD RECOMMENDED ANCHOR TEXT & CONTEXTUAL PLACEMENT INSTRUCTION]`
-- **Implementation Status:** `[Not Started / In Progress / Completed]`
-- **Evidence / Notes:** `[ADD SCREENSHOT OR NOTES]`
+An article on local search links to /services/local-seo/ using 'local SEO services' where relevant.
+
+## Acceptance criteria
+
+Confirm links resolve to intended 200 pages and are navigable with keyboard.
+
+## Evidence and status
+
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
+
+## Official reference
+
+https://developers.google.com/search/docs/crawling-indexing/links-crawlable

@@ -1,48 +1,31 @@
-# Page Speed & Core Web Vitals Audit
+# Core Web Vitals and performance
 
-## Purpose
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-This audit measures page load performance, rendering speed, and Core Web Vitals metrics (LCP, INP, CLS) on desktop and mobile devices to improve user experience and satisfy search ranking criteria.
+## Fundamentals
 
-## Scope
+Field thresholds at the 75th percentile: good LCP ≤2.5s, INP ≤200ms, CLS ≤0.1. Lab results diagnose problems but are not field measurements.
 
-[ADD PAGES / URLS CHECKED: e.g., Homepage, high-traffic landing pages, service pages, media-rich blog posts]
+## Audit procedure
 
-## Audit Method
+Measure representative URLs with PageSpeed Insights, Lighthouse and Chrome Performance. Record device, date, field/lab distinction; inspect critical requests, main thread and layout shifts.
 
-[ADD ACTUAL METHOD / TOOLS: e.g., Google PageSpeed Insights (PSI API), Chrome DevTools Lighthouse, WebPageTest, GSC Core Web Vitals Report]
+## Optimization playbook
 
-## Checklist
+Optimize hero image and critical CSS, reduce unnecessary JavaScript, define image dimensions and lazy-load below-fold images; do not lazy-load the LCP image.
 
-- [ ] Measure Largest Contentful Paint (LCP) (Target: ≤ 2.5 seconds)
-- [ ] Measure Interaction to Next Paint (INP) / First Input Delay (FID) (Target: INP ≤ 200 ms)
-- [ ] Measure Cumulative Layout Shift (CLS) (Target: ≤ 0.1)
-- [ ] Audit First Contentful Paint (FCP) and Time to First Byte (TTFB) (Target: TTFB ≤ 0.8s)
-- [ ] Check render-blocking JavaScript and CSS resources
-- [ ] Audit image compression, responsive sizing, and next-gen format usage (WebP/AVIF)
-- [ ] Verify browser caching headers and server-level compression (Gzip/Brotli)
-- [ ] Inspect third-party scripts (Analytics, chat widgets, ads) impacting execution time
+## Practical example (illustrative, not observed)
 
-## Findings
+A fictional 1 MB hero slows LCP. Resize to appropriate dimensions, use efficient format, and measure again under comparable conditions.
 
-[ADD ACTUAL FINDINGS: Detail failing Core Web Vitals scores, slow TTFB, uncompressed images, or heavy JS execution.]
+## Acceptance criteria
 
-## Evidence
+Compare repeated lab tests and later 28-day field data; no performance improvement is claimed until measured.
 
-[ADD SCREENSHOT / DATA / REFERENCE: Attach PageSpeed Insights scorecards, Lighthouse performance trace diagrams, or GSC Core Web Vitals charts.]
+## Evidence and status
 
-## Priority
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
 
-[High / Medium / Low / Informational]
+## Official reference
 
-## Recommendation
-
-[ADD ACTUAL RECOMMENDATION: Specify image compression steps, lazy-loading attributes, code minification, or CDN integration.]
-
-## Implementation Status
-
-[Not Started / In Progress / Completed / Not Applicable]
-
-## Notes
-
-[ADD ADDITIONAL NOTES: Note server hosting infrastructure details or caching plugin configurations.]
+https://web.dev/articles/vitals

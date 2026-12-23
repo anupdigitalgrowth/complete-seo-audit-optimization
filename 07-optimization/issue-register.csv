@@ -1,0 +1,4 @@
+id,scope,issue,status,priority,evidence,recommendation,owner,acceptance_test
+DEMO-01,synthetic html,Missing description,example,medium,examples/before.html,Write relevant meta description,SEO,Offline checker no longer flags description
+DEMO-02,synthetic html,Unexpected noindex,example,high,examples/before.html,Remove only if page intended for indexing,Developer,Offline checker no longer flags noindex
+LIVE-01,IDG homepage,Fetch unavailable,unverified,review,No live response available,Collect authorized HTML and status,Owner,Record timestamp and response evidence

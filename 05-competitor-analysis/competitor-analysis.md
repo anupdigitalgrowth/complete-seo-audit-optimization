@@ -1,62 +1,31 @@
-# Competitor SEO Analysis
+# Organic competitor analysis and content gaps
 
-## Objective
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-[ADD OBJECTIVE: Define the scope of competitor benchmarking, e.g., to evaluate top 3 organic search competitors, analyze their domain authority, content strategies, backlink profiles, and identify high-value keyword opportunities.]
+## Fundamentals
 
----
+Search competitors are the pages that compete for a query, not necessarily commercial competitors.
 
-## Competitors Analyzed
+## Audit procedure
 
-- **Competitor 01:** `[ADD COMPETITOR 1 NAME & URL]`
-- **Competitor 02:** `[ADD COMPETITOR 2 NAME & URL]`
-- **Competitor 03:** `[ADD COMPETITOR 3 NAME & URL]`
+Choose five target intents and record the top visible organic pages by date, device and location where known; distinguish ads/local packs. Compare page type, answer coverage, UX and original evidence.
 
----
+## Optimization playbook
 
-## Analysis Method
+Build a gap list based on useful needs your pages miss, not competitor word count. Avoid scraping beyond permission and never copy text.
 
-[ADD METHOD / TOOLS: e.g., Ahrefs Domain Comparison, SEMrush Keyword Gap tool, Screaming Frog competitor crawl, Manual SERP layout inspection]
+## Practical example (illustrative, not observed)
 
----
+For 'SEO audit checklist', a fictional competitor covers prioritization but not verification; add an original issue-to-test checklist.
 
-## Comparison Matrix
+## Acceptance criteria
 
-| SEO Metric / Area | Our Website | Competitor 01 | Competitor 02 | Competitor 03 |
-|---|---|---|---|---|
-| **Domain Rating / Authority** | `[ADD METRIC]` | `[ADD METRIC]` | `[ADD METRIC]` | `[ADD METRIC]` |
-| **Estimated Organic Traffic** | `[ADD METRIC]` | `[ADD METRIC]` | `[ADD METRIC]` | `[ADD METRIC]` |
-| **Ranking Keywords Count** | `[ADD METRIC]` | `[ADD METRIC]` | `[ADD METRIC]` | `[ADD METRIC]` |
-| **Total Backlinks / Ref Domains** | `[ADD METRIC]` | `[ADD METRIC]` | `[ADD METRIC]` | `[ADD METRIC]` |
-| **Primary Content Formats** | `[ADD FORMATS]` | `[ADD FORMATS]` | `[ADD FORMATS]` | `[ADD FORMATS]` |
-| **Technical Health / Speed** | `[ADD SCORE]` | `[ADD SCORE]` | `[ADD SCORE]` | `[ADD SCORE]` |
+Document query, URL, observation, opportunity and status; refresh periodically.
 
----
+## Evidence and status
 
-## Comparison Breakdown
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
 
-[ADD ACTUAL COMPARISON LATER: Detail qualitative strengths and weaknesses observed across competitor site architectures, user experience, and on-page optimization.]
+## Official reference
 
----
-
-## Keyword Opportunities
-
-[ADD ACTUAL FINDINGS LATER: List high-volume, low-to-medium difficulty keywords that competitors are ranking for on page 1, but our website is not ranking for.]
-
----
-
-## Content Gaps
-
-[ADD ACTUAL FINDINGS LATER: Identify core topic clusters, FAQ sections, tool calculators, or guide formats present on competitor sites that are missing from our website.]
-
----
-
-## SEO Opportunities
-
-[ADD ACTUAL FINDINGS LATER: Detail strategic quick-win opportunities, internal linking models, schema markup advantages, or user experience differentiators.]
-
----
-
-## Recommendations
-
-[ADD ACTUAL RECOMMENDATIONS LATER: Provide actionable roadmap items for content creation, page optimization, and technical enhancement based on competitor insights.]
+https://developers.google.com/search/docs/fundamentals/creating-helpful-content

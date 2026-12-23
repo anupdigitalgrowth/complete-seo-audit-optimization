@@ -1,47 +1,31 @@
-# Indexing Audit
+# Indexability and Google indexing
 
-## Purpose
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-This audit checks search engine indexation status to verify that indexable pages are properly indexed by Google, while non-indexable/utility pages (admin, login, staging, thank-you pages) are correctly excluded from the index.
+## Fundamentals
 
-## Scope
+An indexable URL can still be absent from Google's index. Indexing requires accessible content and is not guaranteed.
 
-[ADD PAGES / URLS CHECKED: e.g., All published URLs, category pages, tags, thank-you pages, and GSC Page Indexing Report entries]
+## Audit procedure
 
-## Audit Method
+Inspect a representative page set in Search Console; record declared and selected canonical, last crawl, status, robots directives and rendered HTML. Compare indexed URLs with the approved inventory.
 
-[ADD ACTUAL METHOD / TOOLS: e.g., Google Search Console Page Indexing Report, Google `site:` search operator queries, Screaming Frog Meta Robots Extraction]
+## Optimization playbook
 
-## Checklist
+Remove accidental noindex only from intended public pages. Keep private resources behind authentication. Resolve duplicate/canonical conflicts and thin content rather than repeatedly requesting indexing.
 
-- [ ] Check Meta Robots tags (`<meta name="robots" content="index, follow">`) on primary pages
-- [ ] Audit X-Robots-Tag HTTP headers for non-HTML files or specific directives
-- [ ] Inspect Google Search Console "Discovered - currently not indexed" status
-- [ ] Inspect Google Search Console "Crawled - currently not indexed" status
-- [ ] Check for accidental `noindex` directives on important money pages
-- [ ] Ensure utility, cart, search result, and admin pages have appropriate `noindex` rules
-- [ ] Verify soft 404 errors reported in GSC Indexing Report
+## Practical example (illustrative, not observed)
 
-## Findings
+A demo service page has noindex copied from staging. Remove it only after release approval and request inspection of the live URL.
 
-[ADD ACTUAL FINDINGS: Detail indexation coverage issues, excluded pages, or accidental noindex flags.]
+## Acceptance criteria
 
-## Evidence
+Live test shows page accessible; monitor indexing report later, not just the test result.
 
-[ADD SCREENSHOT / DATA / REFERENCE: Insert GSC Indexing Coverage report screenshots or URL Inspection Tool outputs.]
+## Evidence and status
 
-## Priority
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
 
-[High / Medium / Low / Informational]
+## Official reference
 
-## Recommendation
-
-[ADD ACTUAL RECOMMENDATION: Specify meta tag adjustments, GSC URL re-indexing submission steps, or soft 404 remedies.]
-
-## Implementation Status
-
-[Not Started / In Progress / Completed / Not Applicable]
-
-## Notes
-
-[ADD ADDITIONAL NOTES: Note any canonical vs. indexing discrepancies or indexation lag observations.]
+https://developers.google.com/search/docs/crawling-indexing/block-indexing

@@ -1,0 +1,17 @@
+# Sensitive local material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.har
+credentials.json
+service-account*.json
+private/
+exports/private/
+reports/private/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

@@ -1,47 +1,31 @@
-# HTTPS & Security Audit
+# HTTPS and transport security
 
-## Purpose
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-This audit checks site security, SSL/TLS certificate configuration, HTTP-to-HTTPS redirect enforcement, and mixed content issues to guarantee secure user connections and maintain search engine trust signals.
+## Fundamentals
 
-## Scope
+HTTPS protects data in transit when TLS is correctly configured; it does not by itself make a site secure.
 
-[ADD PAGES / URLS CHECKED: e.g., Domain root, subdomains, internal assets (images, CSS, JS), third-party scripts]
+## Audit procedure
 
-## Audit Method
+On an authorized site, inspect certificate validity and hostname, HTTP-to-HTTPS redirects, mixed content and browser warnings. Review response headers using the security checklist.
 
-[ADD ACTUAL METHOD / TOOLS: e.g., SSL Labs Server Test, Screaming Frog Security Crawl, Chrome DevTools Security Tab, WhyNoPadlock.com]
+## Optimization playbook
 
-## Checklist
+Use valid managed certificates, HTTPS-only links and canonical URLs. Test HSTS carefully after confirming every affected HTTPS host works; avoid preload until reviewed.
 
-- [ ] Confirm valid SSL/TLS certificate is installed and active
-- [ ] Verify HTTP automatically redirects to HTTPS via 301 Permanent Redirect
-- [ ] Check Non-WWW vs. WWW domain variants redirect to single secure HTTPS destination
-- [ ] Audit for mixed content warnings (HTTP assets loaded on HTTPS pages)
-- [ ] Validate HTTP Strict Transport Security (HSTS) header implementation
-- [ ] Ensure canonical tags and sitemap entries specify `https://` protocol
-- [ ] Check security header flags (X-Content-Type-Options, X-Frame-Options, Content-Security-Policy)
+## Practical example (illustrative, not observed)
 
-## Findings
+A service page loads an image over HTTP. Serve image through HTTPS and retest browser console.
 
-[ADD ACTUAL FINDINGS: Detail insecure HTTP links, mixed content warnings, or missing 301 redirects.]
+## Acceptance criteria
 
-## Evidence
+No mixed content errors, certificate valid, HTTPS canonical and redirect behavior correct. Do not publish sensitive headers or tokens.
 
-[ADD SCREENSHOT / DATA / REFERENCE: Attach SSL Labs score certificate screenshot or DevTools Security log output.]
+## Evidence and status
 
-## Priority
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
 
-[High / Medium / Low / Informational]
+## Official reference
 
-## Recommendation
-
-[ADD ACTUAL RECOMMENDATION: Specify server-level redirect rules (.htaccess, NGINX, Cloudflare) and mixed content fixes.]
-
-## Implementation Status
-
-[Not Started / In Progress / Completed / Not Applicable]
-
-## Notes
-
-[ADD ADDITIONAL NOTES: Note SSL certificate renewal schedule or CDN SSL configuration.]
+https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html

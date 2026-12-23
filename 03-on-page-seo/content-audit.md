@@ -1,31 +1,31 @@
-# Content SEO Audit
+# Helpful content, E-E-A-T and content refresh
 
-## Purpose
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-This audit evaluates landing page and article content depth, search intent alignment, keyword integration density, readability, E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness) signals, and content gap opportunities.
+## Fundamentals
 
----
+Helpful content answers real user needs; E-E-A-T is a quality concept, not a single measurable ranking score.
 
-## Content Audit Master Matrix
+## Audit procedure
 
-| Page URL | Target Keyword | Search Intent | Word Count | Content Quality Score | Content Gaps Identified | Recommendation | Status |
-|---|---|---|---|---|---|---|---|
-| `[ADD URL 1]` | `[ADD KEYWORD]` | `[Informational]` | `[ADD COUNT]` | `[High / Med / Low]` | `[ADD GAPS]` | `[Expand / Rewrite / Consolidate]` | `[Pending]` |
-| `[ADD URL 2]` | `[ADD KEYWORD]` | `[Transactional]` | `[ADD COUNT]` | `[High / Med / Low]` | `[ADD GAPS]` | `[Add FAQ / Add Schema]` | `[Pending]` |
+Inventory content and intent, review original evidence, factual accuracy, duplication, author context and conversion purpose. Compare pages with similar intent.
 
----
+## Optimization playbook
 
-## Detailed Content Breakdown
+Refresh outdated claims, consolidate redundant pages when appropriate, add original examples and clarify sources. Do not mass-produce thin pages.
 
-### Page 01: `[ADD URL 1]`
+## Practical example (illustrative, not observed)
 
-- **Target URL:** `[ADD URL]`
-- **Target Primary Keyword:** `[ADD TARGET KEYWORD]`
-- **Search Intent:** `[Informational / Navigational / Commercial Investigation / Transactional]`
-- **Current Word Count:** `[ADD WORD COUNT]`
-- **Content Quality & Readability:** `[ADD EVALUATION]`
-- **Relevance & E-E-A-T Signals:** `[ADD EVALUATION: e.g., Author bio present, references cited, original research]`
-- **Content Gaps & Thin Content Issues:** `[ADD ACTUAL CONTENT GAPS: e.g., Missing key topic sub-sections, fails to answer user intent completely, duplicate paragraph blocks]`
-- **Recommendations:** `[ADD ACTUAL RECOMMENDATIONS: e.g., Expand content by 500 words covering X subtopics, add FAQ schema, optimize subheadings]`
-- **Implementation Status:** `[Not Started / In Progress / Completed]`
-- **Evidence / Notes:** `[ADD SCREENSHOT OR NOTES]`
+A generic SEO service page gains a clear audit process, deliverables, limitations and an original anonymized sample.
+
+## Acceptance criteria
+
+Review against intended audience questions; check engagement and conversion over comparable periods.
+
+## Evidence and status
+
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
+
+## Official reference
+
+https://developers.google.com/search/docs/fundamentals/creating-helpful-content

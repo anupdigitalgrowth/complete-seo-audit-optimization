@@ -1,107 +1,31 @@
-# Google Search Console Analysis
+# Search Console performance and indexing analysis
 
-## Property
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-`[ADD PROPERTY URL: e.g., https://domain.com/ or sc-domain:domain.com]`
+## Fundamentals
 
----
+Clicks, impressions, CTR and average position measure Google Search performance, with aggregation and reporting limitations.
 
-## Analysis Period
+## Audit procedure
 
-`[ADD DATE RANGE: e.g., Last 3 months, Last 12 months, or YYYY-MM-DD to YYYY-MM-DD]`
+Use verified read access. Export matching periods and dimensions, document search type, filters, timezone and data freshness. Segment brand/nonbrand, page, device and query; inspect index report.
 
----
+## Optimization playbook
 
-## Performance Overview
+Investigate high-impression low-CTR pages for intent and snippet mismatch; investigate declining pages with comparable periods and seasonality. Never upload raw private exports publicly.
 
-[ADD ACTUAL DATA LATER: Provide high-level narrative summary of total search performance trends, seasonal patterns, and overall site visibility in Google Search.]
+## Practical example (illustrative, not observed)
 
----
+Simulated 100 clicks / 5,000 impressions = 2% CTR; 150 / 6,000 = 2.5%, a +0.5 percentage-point change. Not real IDG results.
 
-## Clicks
+## Acceptance criteria
 
-- **Total Organic Clicks:** `[ADD ACTUAL DATA]`
-- **Click Trend Analysis:** `[ADD ACTUAL DATA]`
+Validate calculations using aggregate totals rather than averaging row CTR; compare equivalent filters and record uncertainty.
 
----
+## Evidence and status
 
-## Impressions
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
 
-- **Total Search Impressions:** `[ADD ACTUAL DATA]`
-- **Impression Trend Analysis:** `[ADD ACTUAL DATA]`
+## Official reference
 
----
-
-## CTR
-
-- **Average Click-Through Rate (CTR):** `[ADD ACTUAL DATA]`
-- **CTR Analysis & SERP Snippet Performance:** `[ADD ACTUAL DATA]`
-
----
-
-## Average Position
-
-- **Average Organic Search Position:** `[ADD ACTUAL DATA]`
-- **Position Distribution Analysis:** `[ADD ACTUAL DATA]`
-
----
-
-## Query Analysis
-
-[ADD ACTUAL FINDINGS LATER: Analyze top-performing search queries, striking-distance keywords (Positions 11-20), high-impression low-CTR queries, and branded vs. non-branded query breakdown.]
-
----
-
-## Page Analysis
-
-[ADD ACTUAL FINDINGS LATER: Identify top organic landing pages by clicks/impressions, decaying content pages losing traffic, and high-potential pages needing metadata CTR optimization.]
-
----
-
-## Device Analysis
-
-- **Desktop Share:** Clicks: `[ADD DATA]` | Impressions: `[ADD DATA]` | CTR: `[ADD DATA]`
-- **Mobile Share:** Clicks: `[ADD DATA]` | Impressions: `[ADD DATA]` | CTR: `[ADD DATA]`
-- **Tablet Share:** Clicks: `[ADD DATA]` | Impressions: `[ADD DATA]` | CTR: `[ADD DATA]`
-- **Device UX Findings:** `[ADD ACTUAL FINDINGS]`
-
----
-
-## Country Analysis
-
-- **Top Target Country 01:** `[ADD COUNTRY & METRICS]`
-- **Top Target Country 02:** `[ADD COUNTRY & METRICS]`
-- **Geographic Search Distribution:** `[ADD ACTUAL FINDINGS]`
-
----
-
-## Indexing Analysis
-
-- **Indexed Pages:** `[ADD COUNT]`
-- **Not Indexed Pages:** `[ADD COUNT]`
-- **Indexation Reasons & Exclusions Breakdown:** `[ADD ACTUAL FINDINGS]`
-
----
-
-## Sitemap Status
-
-- **Submitted Sitemaps:** `[ADD SITEMAP URL]`
-- **Status:** `[Success / Has Errors]`
-- **Discovered URLs Count:** `[ADD COUNT]`
-- **Sitemap Diagnostics:** `[ADD ACTUAL STATUS]`
-
----
-
-## Issues Identified
-
-1. `[ADD ACTUAL ISSUE 1: e.g., High-impression queries stuck on Page 2 with low CTR]`
-2. `[ADD ACTUAL ISSUE 2: e.g., Mobile CTR significantly underperforming desktop CTR]`
-3. `[ADD ACTUAL ISSUE 3: e.g., 45 pages categorized under "Crawled - currently not indexed"]`
-
----
-
-## Recommendations
-
-1. `[ADD ACTUAL RECOMMENDATION 1]`
-2. `[ADD ACTUAL RECOMMENDATION 2]`
-3. `[ADD ACTUAL RECOMMENDATION 3]`
+https://support.google.com/webmasters/answer/7576553

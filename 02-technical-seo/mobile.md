@@ -1,47 +1,31 @@
-# Mobile-Friendliness Audit
+# Mobile-first indexing and accessibility
 
-## Purpose
+[Repository home](../README.md) · [Audit tracker](../07-optimization/issue-register.csv)
 
-This audit evaluates mobile responsiveness, viewport layout settings, mobile-first indexing compatibility, and touch-target usability across various mobile viewport screen sizes.
+## Fundamentals
 
-## Scope
+Google primarily uses mobile content for indexing; responsive layouts should maintain equivalent primary content and metadata.
 
-[ADD PAGES / URLS CHECKED: e.g., Homepage, primary service pages, checkout/form templates, blog layout, navigation drawer]
+## Audit procedure
 
-## Audit Method
+Test mobile viewport, navigation, form labels, contrast, keyboard access, tap targets, content parity and rendered HTML. Check screenshots at 320px and desktop widths.
 
-[ADD ACTUAL METHOD / TOOLS: e.g., Google Search Console Mobile Usability Report, Chrome DevTools Device Mode emulator, Google Mobile-Friendly Testing Workflow]
+## Optimization playbook
 
-## Checklist
+Use responsive CSS, descriptive labels, accessible semantic links and stable layout. Keep primary content present on mobile instead of hiding it.
 
-- [ ] Confirm viewport meta tag is present (`<meta name="viewport" content="width=device-width, initial-scale=1">`)
-- [ ] Check for horizontal scrolling / content wider than screen issues
-- [ ] Validate touch targets (Buttons and links are comfortably sized and spaced for fingers)
-- [ ] Ensure font sizes are readable on mobile without zooming (Min 16px body font)
-- [ ] Verify pop-ups, modals, or intrusive interstitials do not block mobile content accessibility
-- [ ] Confirm parity between desktop and mobile content (Mobile-First Indexing requirement)
-- [ ] Validate mobile navigation menu usability and accessibility
+## Practical example (illustrative, not observed)
 
-## Findings
+A contact button overlaps the footer on 320px screens. Use a wrapping flex layout and retest form submission.
 
-[ADD ACTUAL FINDINGS: Detail mobile viewport errors, small font sizes, or overlapping clickable elements.]
+## Acceptance criteria
 
-## Evidence
+No horizontal overflow or blocked primary content; test keyboard and mobile navigation manually.
 
-[ADD SCREENSHOT / DATA / REFERENCE: Insert Chrome DevTools mobile view screenshots or GSC Mobile Usability error reports.]
+## Evidence and status
 
-## Priority
+Live result: **not verified**. Record actual URL, timestamp, tool, evidence, severity, assigned owner and retest status in the issue register. A missing tool result is unknown, not a confirmed problem. Do not apply production changes without authorization.
 
-[High / Medium / Low / Informational]
+## Official reference
 
-## Recommendation
-
-[ADD ACTUAL RECOMMENDATION: Provide CSS media query adjustments, button padding rules, or layout breakpoint fixes.]
-
-## Implementation Status
-
-[Not Started / In Progress / Completed / Not Applicable]
-
-## Notes
-
-[ADD ADDITIONAL NOTES: Note testing results across iOS Safari and Android Chrome.]
+https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing
