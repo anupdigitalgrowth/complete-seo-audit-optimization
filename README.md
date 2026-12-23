@@ -10,11 +10,15 @@
 ![Python](https://img.shields.io/badge/Python-Offline%20HTML%20Checker-0F766E?style=for-the-badge)
 ![Security](https://img.shields.io/badge/Security-Defensive%20Review-334155?style=for-the-badge)
 
-[Audit guides](#audit-library) · [Run the checker](#quick-start) · [Portfolio case study](#portfolio-case-study) · [Security](SECURITY.md)
+[Complete SEO study notes](seo-notes/README.md) · [Audit guides](#audit-library) · [Run the checker](#quick-start) · [Portfolio case study](#portfolio-case-study) · [Security](SECURITY.md)
 
 </div>
 
 > **Evidence policy:** This is a personal portfolio and educational project. The offline HTML checker and synthetic examples are reproducible. No live audit findings, client results, production changes or ranking gains are claimed.
+
+## Complete SEO study notes
+
+Explore **[182 individual SEO lessons across 16 modules](seo-notes/README.md)** covering fundamentals, keyword research, on-page, technical SEO, performance, content, structured data, off-page and local SEO, e-commerce, international SEO, analytics, AI search, website security, audit delivery, career projects and specialist diagnostics. Each file includes practical examples, audit procedures, limitations, an exercise, interview revision and official learning references.
 
 ## What this project demonstrates
 
